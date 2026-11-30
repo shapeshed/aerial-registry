@@ -2381,3 +2381,73 @@ stream_url = "https://dreamsiteradiocp6.com/proxy/rmcosta?mp=/stream"
 name = "Radio Maria Ivory Coast"
 reason = "Suspicious proxy URL structure suggests aggregator/restreaming rather than official station broadcast"
 
+[[rejected]]
+stream_url = "https://streaming.exclusive.radio/er/ericclapton/icecast.audio"
+name = "Eric Clapton "
+reason = "Artist-specific vanity stream lacking station identity; functions as pure aggregator rather than broadcaster."
+
+[[rejected]]
+stream_url = "https://ilm.stream12.radiohost.de/ilm_iloveusonlyrapradio_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzk1NzM0MDkxJmQ9NDUwMTJkM2U0NmM4NzI1YTVjYTI"
+name = "i love radio - US Only Rap&HipHop Radio"
+reason = "Duplicate of station #3 with same 'i love radio' streaming infrastructure and weaker vote count."
+
+[[rejected]]
+stream_url = "http://stream.antenne.de/lovesongs"
+name = "Antenne Bayern - Lovesongs"
+reason = "Insufficient vote count (1541) and vague theme 'love' lacks musical identity; likely playlist aggregator."
+
+[[rejected]]
+stream_url = "http://ilm.stream12.radiohost.de/ilm_ilove2dance_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzk1NzQ1Njc4JmQ9ZmUwNWEzMGIwZDRkMDczNzhjMDA"
+name = "i love radio - 2 dance"
+reason = "Duplicate stream from same 'i love radio' infrastructure with weak vote count and minimal identity."
+
+[[rejected]]
+stream_url = "https://0n-christmas.radionetz.de/0n-christmas.mp3"
+name = "- 0 N - Christmas on Radio"
+reason = "Spammy name format with leading symbol; seasonal/holiday aggregator with limited listening appeal."
+
+[[rejected]]
+stream_url = "http://f111.rndfnk.com/ard/rbb/radioeins/live/mp3/48/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=3Mftwb9zMLAqw7WC91VVhq0P1So&token=ONodzM3jw8zxL6Oj4AG3qZKPm6sl84h8Y4qgIe0RcyI&tvf=lRBxRxzg6xhmMTExLnJuZGZuay5jb20"
+name = "radioeins-rbb-56 kbit/s"
+reason = "Duplicate of station #13; identical station with token/session parameters in URL."
+
+[[rejected]]
+stream_url = "http://d111.rndfnk.com/ard/rbb/radioeins/live/mp3/48/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=3MfLzEAmIWarLxC83a5t4KXyBhc&token=oV2fS0gLmCeTdxU56PDzwwVoBAkOAOP3oU1HQA7HacA&tvf=WRE_kd_Q6xhkMTExLnJuZGZuay5jb20"
+name = "radio eins | rbb | neuer Stream | niedrige Qualit\u00e4t"
+reason = "Duplicate of station #10 with identical streaming infrastructure and lower vote count."
+
+[[rejected]]
+stream_url = "https://ilm.stream18.radiohost.de/ilm_ilovehiphop_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzk1NzQxMDU1JmQ9MGY0M2EzMTg1YzA3NGU1NjQ1YTk"
+name = "I love Radio Hip Hop"
+reason = "Duplicate from same 'i love radio' infrastructure with no tags defined and weak vote count."
+
+[[rejected]]
+stream_url = "http://ilm.stream27.radiohost.de/ilm_ilovetop100charts_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzk1NzUxNTY3JmQ9MTk4YjA0MjRkMjBkOGEwYTgyMWM"
+name = "i love radio - top 100 charts"
+reason = "Duplicate from same 'i love radio' infrastructure; generic playlist aggregator without station identity."
+
+[[rejected]]
+stream_url = "http://ilm.stream27.radiohost.de/ilm_ilovegreatesthits_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzk1NzM1NzUxJmQ9MzhkNWRkMDJiYTIzODAxODAyMDY"
+name = "i love radio - greatest hits"
+reason = "Duplicate from same 'i love radio' infrastructure; generic playlist aggregator without meaningful identity."
+
+[[rejected]]
+stream_url = "https://0nlineradio.radioho.st/lounge-ibiza-chillout-lounge?ref=rb26"
+name = "IBIZA CHILLOUT LOUNGE - Ambient, Deep House, Balearic, Smooth Jazz, Acoustic, Chill House, Lo-Fi, Chillwave, Dream Pop, Electro, Tropical House, Sunset Chill, Caf\u00e9 del Mar, Soft Electronica, Slow House, Ambient, Relax, Easy Listening, Beach Vibes, Summer"
+reason = "Spammy name with excessive keyword stuffing; generic internet aggregator with no real station identity."
+
+[[rejected]]
+stream_url = "https://1a-christmas.radionetz.de/1a-christmas.mp3"
+name = "- 1 A - Christmas on Radio"
+reason = "Seasonal/temporary channel; insufficient permanent station identity."
+
+[[rejected]]
+stream_url = "http://streamplus52.leonex.de:11216/;"
+name = "Das Radio der von Neil Young Get\u00f6teten"
+reason = "Spammy/junk station name; offensive/nonsensical branding with no legitimate station identity."
+
+[[rejected]]
+stream_url = "https://0n-christmas.radionetz.de/0n-christmas.aac"
+name = "- 0 N - Christmas on Radio"
+reason = "Seasonal/temporary channel; duplicate concept with insufficient permanent station identity."
+
