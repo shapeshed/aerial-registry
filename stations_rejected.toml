@@ -2381,3 +2381,73 @@ stream_url = "https://dreamsiteradiocp6.com/proxy/rmcosta?mp=/stream"
 name = "Radio Maria Ivory Coast"
 reason = "Suspicious proxy URL structure suggests aggregator/restreaming rather than official station broadcast"
 
+[[rejected]]
+stream_url = "https://streaming.exclusive.radio/er/ericclapton/icecast.audio"
+name = "Eric Clapton "
+reason = "Artist tribute stream, not a real station with independent identity."
+
+[[rejected]]
+stream_url = "http://icecast.ndr.de/ndr/ndrinfo/schleswigholstein/mp3/128/stream.mp3"
+name = "NDR Info (Schleswig-Holstein)"
+reason = "Duplicate of NDR Info brand with marginal vote differential; include Hamburg variant only."
+
+[[rejected]]
+stream_url = "https://ilm.stream27.radiohost.de/ilm_iloveusonlyrapradio_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzk2MTY4MjUzJmQ9NjY2NzFkOGU1MDVhODczYWM4YWE"
+name = "i love radio - US Only Rap&HipHop Radio"
+reason = "Geographically misleading for German registry; US-focused stream from German host."
+
+[[rejected]]
+stream_url = "http://stream.antenne.de/lovesongs"
+name = "Antenne Bayern - Lovesongs"
+reason = "Spammy formatted channel with minimal votes and generic 'lovesongs' branding."
+
+[[rejected]]
+stream_url = "http://ilm.stream18.radiohost.de/ilm_ilove2dance_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzk2MTgyMTc4JmQ9YjNhNzQ3ODhiN2FjNTg3NWIxMzk"
+name = "i love radio - 2 dance"
+reason = "Generic i love radio sub-channel with minimal audience (954 votes) and low differentiation."
+
+[[rejected]]
+stream_url = "https://0n-christmas.radionetz.de/0n-christmas.mp3"
+name = "- 0 N - Christmas on Radio"
+reason = "Leading special character, seasonal/limited appeal, low votes."
+
+[[rejected]]
+stream_url = "http://f121.rndfnk.com/ard/rbb/radioeins/live/mp3/48/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=3Mu5gzkVdQc3pSgbFKnFKk56ml7&token=h1MTNnzDJZ7LW71Q6kqipMOJ6l9wcyHNtoCWXD5t9ps&tvf=g5nztN1q7RhmMTIxLnJuZGZuay5jb20"
+name = "radioeins-rbb-56 kbit/s"
+reason = "Duplicate of station 13 with identical stream; exclude lower-vote variant."
+
+[[rejected]]
+stream_url = "https://ilm.stream27.radiohost.de/ilm_ilovehiphop_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzk2MTc1NTc5JmQ9MThlYTBjMmI2NjIwY2E2Njc2NzM"
+name = "I love Radio Hip Hop"
+reason = "Generic i love radio variant with no tags defined and low differentiation from index 3."
+
+[[rejected]]
+stream_url = "http://ilm.stream27.radiohost.de/ilm_ilovetop100charts_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzk2MTg3NjA1JmQ9MjUxOThhYzA3NjI0MThiNzI1NWI"
+name = "i love radio - top 100 charts"
+reason = "Spammy aggregator-style charts playlist with no unique station identity."
+
+[[rejected]]
+stream_url = "https://0nlineradio.radioho.st/lounge-ibiza-chillout-lounge?ref=rb26"
+name = "IBIZA CHILLOUT LOUNGE - Ambient, Deep House, Balearic, Smooth Jazz, Acoustic, Chill House, Lo-Fi, Chillwave, Dream Pop, Electro, Tropical House, Sunset Chill, Caf\u00e9 del Mar, Soft Electronica, Slow House, Ambient, Relax, Easy Listening, Beach Vibes, Summer"
+reason = "Excessively spammy name with keyword-stuffing in URL; pure aggregator without station identity."
+
+[[rejected]]
+stream_url = "http://ilm.stream18.radiohost.de/ilm_ilovegreatesthits_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzk2MTY4MzYxJmQ9YWIwOTBlZWRhYjQ5NDQxMjg5NTk"
+name = "i love radio - greatest hits"
+reason = "Generic i love radio sub-channel with minimal differentiation and low votes."
+
+[[rejected]]
+stream_url = "https://1a-christmas.radionetz.de/1a-christmas.mp3"
+name = "- 1 A - Christmas on Radio"
+reason = "Spammy name format with leading dash; seasonal-only niche station without year-round identity."
+
+[[rejected]]
+stream_url = "http://streamplus52.leonex.de:11216/;"
+name = "Das Radio der von Neil Young Get\u00f6teten"
+reason = "Spammy/junk name referencing violence; no legitimate station identity."
+
+[[rejected]]
+stream_url = "https://0n-christmas.radionetz.de/0n-christmas.aac"
+name = "- 0 N - Christmas on Radio"
+reason = "Duplicate seasonal concept with leading dash spam formatting; low bitrate and niche appeal."
+
