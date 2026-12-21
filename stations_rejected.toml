@@ -2381,3 +2381,43 @@ stream_url = "https://dreamsiteradiocp6.com/proxy/rmcosta?mp=/stream"
 name = "Radio Maria Ivory Coast"
 reason = "Suspicious proxy URL structure suggests aggregator/restreaming rather than official station broadcast"
 
+[[rejected]]
+stream_url = "https://streaming.exclusive.radio/er/ericclapton/icecast.audio"
+name = "Eric Clapton "
+reason = "Artist-focused internet aggregator without real station identity"
+
+[[rejected]]
+stream_url = "http://icecast.ndr.de/ndr/ndrinfo/schleswigholstein/mp3/128/stream.mp3"
+name = "NDR Info (Schleswig-Holstein)"
+reason = "Duplicate of NDR Info regional network; similar votes and format"
+
+[[rejected]]
+stream_url = "https://0n-christmas.radionetz.de/0n-christmas.mp3"
+name = "- 0 N - Christmas on Radio"
+reason = "Seasonal/novelty station with minimal year-round relevance and junk-like name format"
+
+[[rejected]]
+stream_url = "https://0nlineradio.radioho.st/lounge-ibiza-chillout-lounge?ref=rb26"
+name = "IBIZA CHILLOUT LOUNGE - Ambient, Deep House, Balearic, Smooth Jazz, Acoustic, Chill House, Lo-Fi, Chillwave, Dream Pop, Electro, Tropical House, Sunset Chill, Caf\u00e9 del Mar, Soft Electronica, Slow House, Ambient, Relax, Easy Listening, Beach Vibes, Summer"
+reason = "Spammy name format with excessive keyword stuffing; pure internet aggregator without real station identity"
+
+[[rejected]]
+stream_url = "https://1a-christmas.radionetz.de/1a-christmas.mp3"
+name = "- 1 A - Christmas on Radio"
+reason = "Seasonal novelty station with junk-like name format; minimal relevance outside holidays"
+
+[[rejected]]
+stream_url = "http://streamplus52.leonex.de:11216/;"
+name = "Das Radio der von Neil Young Get\u00f6teten"
+reason = "Spammy/junk name with no legitimate station identity"
+
+[[rejected]]
+stream_url = "https://0n-christmas.radionetz.de/0n-christmas.aac"
+name = "- 0 N - Christmas on Radio"
+reason = "Seasonal/temporary station with generic name and low legitimacy as a permanent registry entry"
+
+[[rejected]]
+stream_url = "https://streams.rautemusik.fm/techno/mp3-192/?ref=radiobrowser"
+name = "__TECHNO__ by rautemusik.fm"
+reason = "Spammy formatted name with generic genre-channel aggregator branding, not a real station identity"
+
